@@ -1,4 +1,4 @@
-# User Model RFC
+# RFC 0001 - User Model
 
 ```ts
 interface User {
