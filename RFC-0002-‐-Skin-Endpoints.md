@@ -8,7 +8,7 @@
 
 **Start Date:** 2023-10-12
 
-**Author:** @jacksonsalopek
+**Author:** [@jacksonsalopek](https://github.com/jacksonsalopek)
 
 **Related components:** @skintracker/api
 
