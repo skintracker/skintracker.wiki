@@ -8,7 +8,7 @@
 
 **Start Date:** 2023-10-13
 
-**Author:** @nazhang8888
+**Author:** [@nazhang8888](https://github.com/nazhang8888)
 
 **Related components:** @skintracker/api
 
