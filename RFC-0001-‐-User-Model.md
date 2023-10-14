@@ -18,20 +18,6 @@ Why are we doing this? What use cases does it support? What is the expected outc
 
 ## Detailed design
 
-`
-
-`
-
-## Drawbacks
-
-Why should we not do this?
-
-## Alternatives
-
-What other designs have been considered? What is the impact of not doing this?
-
-## Unresolved questions
-
 ### GetPlayerSummaries (v0002)
 
 **Example URL**: 
@@ -68,4 +54,16 @@ interface User {
     tracking: TrackedSkin[] // skin model already exists not writing lel.
 }
 ```
+
+## Drawbacks
+
+Why should we not do this?
+
+## Alternatives
+
+What other designs have been considered? What is the impact of not doing this?
+
+## Unresolved questions
+
+
 
