@@ -10,13 +10,13 @@
 
 ## Summary
 
-One paragraph explanation of the feature.
+The user model draws from the steam API and internal SQL tables to synthesize its data. The purpose of this model is to facilitate a user-centered design approach, ultimately leading to more successful and user-friendly software and systems.
 
 ## Motivation
 
-Why are we doing this? What use cases does it support? What is the expected outcome?
+We require a representation of the user in the form of data that manifests as an object consisting of various properties. These properties help to clarify requirements, prioritize use cases, and ensures usability improvement.  
 
-## Detailed design
+## Detailed Design
 
 ### GetPlayerSummaries (v0002)
 
