@@ -60,8 +60,12 @@ Some data associated with a Steam account may be hidden if the user has their pr
 
 ```ts
 interface User {
-    steamid: string /// 64bit SteamID of the user
-    tracking: TrackedSkin[] // skin model already exists not writing lel
+    steamid: string // 64bit SteamID of the user.
+    personaname: string // The player's persona name (display name).
+    profileurl: string // The full URL of the player's Steam Community profile.
+    avatar: string // The full URL of the player's 32x32px avatar. If the user hasn't configured an avatar, this will be the default "?" avatar.
+    avatarmedium: string // The full URL of the player's 64x64px avatar. If the user hasn't configured an avatar, this will be the default "?" avatar.
+    tracking: TrackedSkin[] // skin model already exists not writing lel.
 }
 ```
 
