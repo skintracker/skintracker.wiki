@@ -14,15 +14,13 @@
 
 ## Summary
 
-One paragraph explanation of the feature.
+These endpoints aim to enable CS2 players to effortlessly manage lists of specific skins and their lowest prices. Users can see an aggregate view of watched skins at their lowest price, enhancing their overall trading experience.
 
 ## Motivation
 
-Why are we doing this? What use cases does it support? What is the expected outcome?
+By implementing user endpoints, the project empowers players to efficiently manage their tracked skins, making it easier to stay organized and informed about their anticipated trades. These features enhance user engagement, foster community interactions, and offer a more immersive gaming experience, all while catering to the growing interest in skin trading within the CS2 community.
 
 ## Detailed design
-
-This is the bulk of the RFC. Explain the design in enough detail for somebody familiar with the network to understand, and for somebody familiar with the code practices to implement. This should get into specifics and corner-cases, and include examples of how the feature is used.
 
 ```ts
 const USER_ENDPOINTS = [
@@ -35,7 +33,7 @@ const USER_ENDPOINTS = [
       
       },
       response:{
-        [tracking: string]: TrackedSkin[] // i.e. "list name": "watched items"
+        [tracking: string]: TrackedSkin[] // i.e. "list name": "tracked items array"
       },
     },
     {
