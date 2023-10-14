@@ -34,7 +34,7 @@ Returns basic profile information for a list of 64-bit Steam IDs.
 **Return Value**: 
 Some data associated with a Steam account may be hidden if the user has their profile visibility set to "Friends Only" or "Private". In that case, only public data will be returned.
 
-#### Public Data
+### Public Data
 
 - `steamid`: 64bit SteamID of the user
 - `personaname`: The player's persona name (display name)
