@@ -12,7 +12,6 @@
 
 **Related components:** @skintracker/api
 
-**JIRA issues:** N/A
 ## Summary
 
 One paragraph explanation of the feature.
@@ -31,11 +30,12 @@ const USER_ENDPOINTS = [
       method: "GET",
       URL:"/user/:id/tracking",
       body: {
-        
-        
+      uuid: string, // 128bit values cryptographically generated univerally unique identifier.
+      steamid: string, // 64bit SteamID of the user.
+      
       },
       response:{
-        
+        [tracking: string]: TrackedSkin[] // i.e. "list name": "watched items"
       },
     },
     {
