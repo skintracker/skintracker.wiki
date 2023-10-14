@@ -4,7 +4,7 @@
 
 **Start Date:** 2023-10-12
 
-**Author:** Charles Rooney
+**Author:** [@crooney36](https://github.com/crooney36) [@nazhang8888](https://github.com/nazhang8888)
 
 **JIRA issues:** N/A
 
@@ -18,7 +18,9 @@ Why are we doing this? What use cases does it support? What is the expected outc
 
 ## Detailed design
 
-This is the bulk of the RFC. Explain the design in enough detail for somebody familiar with the network to understand, and for somebody familiar with the code practices to implement. This should get into specifics and corner-cases, and include examples of how the feature is used.
+`
+
+`
 
 ## Drawbacks
 
@@ -29,17 +31,6 @@ Why should we not do this?
 What other designs have been considered? What is the impact of not doing this?
 
 ## Unresolved questions
-
-What parts of the design are still to be done?
-
-
-```ts
-interface User {
-  steamid: string
-  tracking: TrackedSkin[]
-}
-```
-
 
 ### GetPlayerSummaries (v0002)
 
@@ -64,16 +55,13 @@ Some data associated with a Steam account may be hidden if the user has their pr
 - `profileurl`: The full URL of the player's Steam Community profile.
 - `avatar`: The full URL of the player's 32x32px avatar. If the user hasn't configured an avatar, this will be the default "?" avatar.
 - `avatarmedium`: The full URL of the player's 64x64px avatar. If the user hasn't configured an avatar, this will be the default "?" avatar.
-- `avatarfull`: The full URL of the player's 184x184px avatar. If the user hasn't configured an avatar, this will be the default "?" avatar.
-- `personastate`: The user's current status. `0` - Offline, `1` - Online, `2` - Busy, `3` - Away, `4` - Snooze, `5` - looking to trade, `6` - looking to play. If the player's profile is private, this will always be "0", except if the user has set their status to looking to trade or looking to play, because a bug makes those statuses appear even if the profile is private.
-- `communityvisibilitystate`: This represents whether the profile is visible or not, and if it is visible, why you are allowed to see it. Note that because this WebAPI does not use authentication, there are only two possible values returned: `1` - the profile is not visible to you (Private, Friends Only, etc), `3` - the profile is "Public", and the data is visible. Mike Blaszczak's [post on Steam forums](http://forums.steampowered.com/forums/showpost.php?p=31955251&postcount=3) explains, "The community visibility state this API returns is different than the privacy state. It's the effective visibility state from the account making the request to the account being viewed given the requesting account's relationship to the viewed account."
-- `profilestate`: If set, indicates the user has a community profile configured (will be set to '1')
-- `lastlogoff`: The last time the user was online, in unix time.
-- `commentpermission`: If set, indicates the profile allows public comments.
 
-### API Endpoint
+### User Model
 
-```
-POST /user/:id
+```ts
+interface User {
+    steamid: string /// 64bit SteamID of the user
+    tracking: TrackedSkin[] // skin model already exists not writing lel
+}
 ```
 
