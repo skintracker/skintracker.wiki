@@ -12,7 +12,7 @@
 
 **Related components:** (if any)
 
-**JIRA issues:** (list of SL- numbers)
+**GH issues:** (link to relevant issue)
 
 ## Summary
 
