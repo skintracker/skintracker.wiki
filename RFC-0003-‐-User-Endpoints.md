@@ -39,38 +39,6 @@ const USER_ENDPOINTS = [
       method: "POST",
       URL:"/user/:id/tracking",
       body: {
-        const USER_ENDPOINTS = [
-    {
-      method: "GET",
-      URL:"/user/:id/tracking",
-      body: {
-        uuid: string, // 128bit values cryptographically generated universally unique identifier.
-        steamid: string, // 64bit SteamID of the user.
-      },
-      response:{
-        [tracking: string]: TrackedSkin[] // i.e. "list name": "tracked items array"
-      },
-    },
-    {
-      method: "POST",
-      URL:"/user/:id/tracking",
-      body: {
-        const USER_ENDPOINTS = [
-    {
-      method: "GET",
-      URL:"/user/:id/tracking",
-      body: {
-        uuid: string, // 128bit values cryptographically generated universally unique identifier.
-        steamid: string, // 64bit SteamID of the user.
-      },
-      response:{
-        [tracking: string]: TrackedSkin[] // i.e. "list name": "tracked items array"
-      },
-    },
-    {
-      method: "POST",
-      URL:"/user/:id/tracking",
-      body: {
         item: string, // i.e. AK-47
         name: string, // i.e. Aquamarine Revenge
         exterior: string, // i.e. FN | MW | FT | WW | BS
@@ -78,20 +46,6 @@ const USER_ENDPOINTS = [
       },
       response:{
         200 OK
-      },
-    },
-  ]
-        
-      },
-      response:{
-        
-      },
-    },
-  ]
-        
-      },
-      response:{
-        
       },
     },
   ]
