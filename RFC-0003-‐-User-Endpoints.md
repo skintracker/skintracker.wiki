@@ -44,9 +44,8 @@ const USER_ENDPOINTS = [
         exterior: string, // i.e. FN | MW | FT | WW | BS
         category: string, // i.e. Normal | Souvenir | StatTrak 
       },
-      response:{
-        200 OK
-      },
+      response: 200 OK
+      
     },
   ]
 ```
