@@ -57,7 +57,7 @@ interface User {
 
 ## Drawbacks
 
-What should it provide?
+What should it provide? (e.g. subscription)
 
 
 ## Alternatives
