@@ -61,6 +61,17 @@ What other designs have been considered? What is the impact of not doing this?
 
 What parts of the design are still to be done?
 
+image_url
+image_url_steam
+REQUIRES SUBSCRIPTION [csgoskins.gg API](https://csgoskins.gg/docs/)
+GET /api/v1/prices
+
+[Skinport API](https://docs.skinport.com/)
+GET /v1/items
+
+[csfloat](https://docs.csfloat.com)
+GET https://csfloat.com/api/v1/listings
+
 
 ### API Endpoint
 
