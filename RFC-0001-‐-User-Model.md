@@ -57,11 +57,12 @@ interface User {
 
 ## Drawbacks
 
-Why should we not do this?
+What should it provide?
+
 
 ## Alternatives
 
-What other designs have been considered? What is the impact of not doing this?
+There are none.
 
 ## Unresolved questions
 
