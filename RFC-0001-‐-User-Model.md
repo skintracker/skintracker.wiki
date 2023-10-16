@@ -1,6 +1,10 @@
 # RFC 0001 - User Model
 
-**Type:** Feature
+**RFC ID:** 0001
+
+**Feature Name:** User Model
+
+**Type:** Feature, API Spec
 
 **Start Date:** 2023-10-12
 
