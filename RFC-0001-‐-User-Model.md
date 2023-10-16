@@ -61,13 +61,24 @@ interface User {
 
 ## Drawbacks
 
-As it currently stands, the user model is not equipped to handle additional functionalities such as user preferences, user activity history, or security-related features. There may be security and privacy concerns, especially when dealing with user profiles in the context of monetization (e.g. subscription service). The interface does not currently allow for additional user-specific data or customization.
+* As it currently stands, the user model is not equipped to handle additional functionalities such as user preferences, user activity history, or security-related features. There may be security and privacy concerns, especially when dealing with user profiles in the context of monetization (e.g. subscription service). The interface does not currently allow for additional user-specific data or customization.
+
+* Limited Functionality: The current user model primarily focuses on basic user information, lacking the capacity for more complex features like user preferences, behavioral analytics, transaction history, or enhanced security measures.
+
+* Privacy Concerns: Utilizing data from Steam means relying on the user's profile settings on Steam. If a user has set their profile to "Friends Only" or "Private," the application will have limited access to data, potentially diminishing the user experience in the Skintracker platform.
+
+* Scalability Issues: As the platform grows, the simplistic nature of the user model might not scale well, especially if there's a need to incorporate more detailed user data or functionalities in the future.
+
+* Dependency on External Systems: The reliance on the Steam API means that any changes or issues with Steam's services could directly impact the Skintracker platform's functionality.
 
 ## Alternatives
 
-There are no alternatives.
+A hybrid user model could be considered where basic user information is drawn from the Steam API, but additional information is managed by Skintracker's internal systems. This would reduce dependency on external services and allow additional data to be stored for our users, such as transaction history, preferences and analytics.
 
 ## Unresolved questions
 
+* Customization and Expansion: What are the plans for future expansion of the user model? How easy would it be to add new features or fields to the model in the future?
+
+* Error Handling and Reliability: How will the system handle potential changes in the Steam API? Is there a strategy for managing downtime or loss of data connectivity?
 
 
