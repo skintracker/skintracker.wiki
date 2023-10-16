@@ -57,8 +57,6 @@ interface User {
 
 ## Drawbacks
 
-What should it provide? (e.g. subscription)
-
 As it currently stands, the user model is not equipped to handle additional functionalities such as user preferences, user activity history, or security-related features. There may be security and privacy concerns, especially when dealing with user profiles in the context of monetization (e.g. subscription service). The interface does not currently allow for additional user-specific data or customization.
 
 ## Alternatives
