@@ -8,7 +8,7 @@
 
 **Start Date:** 2023-10-13
 
-**Author:** [@nazhang8888](https://github.com/nazhang8888)
+**Author:** [@nazhang8888](https://github.com/nazhang8888) [@crooney36](https://github.com/crooney36)
 
 **Related components:** @skintracker/api
 
@@ -54,11 +54,18 @@ const USER_ENDPOINTS = [
 
 Why should we not do this?
 
+
 ## Alternatives
 
 What other designs have been considered? What is the impact of not doing this?
 
+Rather than building this system internally, partnering with an existing skin trading platform to provide this service to users could have been an option.
+
 ## Unresolved questions
+
+How will user authentication be handled for these endpoints, and what security measures will be implemented to protect user data?
+
+What will be the exact rate limits on these endpoints to prevent abuse or overuse of the system?
 
 What parts of the design are still to be done?
 
