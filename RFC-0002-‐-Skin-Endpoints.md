@@ -39,7 +39,10 @@ const SKIN_ENDPOINTS = [
       category: string, // i.e. Normal | Souvenir | StatTrak
     },
     response: {
-      [market: string]: string // i.e. "bitskins": "$25.00"
+      [market: string]: {
+        price: string // "25.00"
+        url: string // clickthrough url to market
+      }
     },
   },
   {
